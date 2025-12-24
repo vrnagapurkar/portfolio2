@@ -10,7 +10,7 @@ export function Experience() {
       location: "Minneapolis, MN",
       period: "Aug 2025 - Present",
       description:
-        "Designed and implemented role-based access control (RBAC) and segregation-of-duties (SoD) logic within Oracle Fusion Cloud ERP/EPM, supporting production systems subject to SOX compliance.\nBuilt and automated access provisioning and validation workflows through Pathlock and Oracle RMC, reducing manual configuration and improving consistency across environments.\nLed internal initiative for automated security tool development for cybersecurity regulatory frameworks.\nDeveloped an internal SoD analysis tool in Python that allows users to upload access data files and generates structured Excel reports identifying SoD conflicts.\nLead development of microservices architecture serving 1M+ users. Implemented CI/CD pipelines reducing deployment time by 60%.",
+        "Designed and implemented role-based access control (RBAC) and segregation-of-duties (SoD) logic within Oracle Fusion Cloud ERP/EPM, supporting production systems subject to SOX compliance.\nBuilt and automated access provisioning and validation workflows through Pathlock and Oracle RMC, reducing manual configuration and improving consistency across environments.\nLed internal initiative for automated security tool development for cybersecurity regulatory frameworks.\nDeveloped an internal SoD analysis tool in Python that allows users to upload access data files and generates structured Excel reports identifying SoD conflicts.",
       // technologies: ["React", "TypeScript", "Node.js", "AWS", "PostgreSQL"],
     }
   ]
