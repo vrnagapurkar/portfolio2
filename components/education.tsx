@@ -5,11 +5,11 @@ export function Education() {
   const education = [
     {
       degree: "Bachelor of Science in Computer Science",
-      school: "University Name",
-      location: "City, State",
-      period: "2018 - 2022",
+      school: "University of Minnesota - Twin Cities",
+      location: "Minneapolis, MN",
+      period: "2023 - 2025",
       description:
-        "GPA: 3.8/4.0. Relevant coursework: Data Structures, Algorithms, Database Systems, Web Development, Software Engineering",
+        "Relevant coursework: Data Structures, Algorithms, Database Systems, Software Development, Computer Vision, Machine Learning, Operating Systems.",
     },
     // Add more education entries as needed
   ]

@@ -6,29 +6,19 @@ import { ExternalLink, Github, FolderGit2 } from "lucide-react"
 export function Projects() {
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "Self-Service API Gateway with Dynamic Routing",
       description:
-        "Full-stack e-commerce application with payment integration, inventory management, and admin dashboard.",
-      technologies: ["Next.js", "Stripe", "PostgreSQL", "Tailwind CSS"],
-      github: "https://github.com/yourusername/project",
-      demo: "https://project-demo.com",
+        "Built a lightweight API Gateway in Go that dynamically routes HTTP requests to backend services using path- and header-based routing",
+      technologies: ["Go", "Kubernetes", "Terraform", "Helm"],
+      github: "https://github.com/vrnagapurkar/api-gateway",
     },
     {
-      title: "Task Management App",
+      title: "Serverless File Storage Platform",
       description:
-        "Collaborative task management tool with real-time updates, drag-and-drop interface, and team workspaces.",
-      technologies: ["React", "Firebase", "TypeScript", "Zustand"],
-      github: "https://github.com/yourusername/project2",
-      demo: "https://project2-demo.com",
-    },
-    {
-      title: "Weather Dashboard",
-      description:
-        "Weather forecasting application with location-based predictions, interactive maps, and historical data visualization.",
-      technologies: ["Vue.js", "OpenWeather API", "Chart.js", "Node.js"],
-      github: "https://github.com/yourusername/project3",
-      demo: "https://project3-demo.com",
-    },
+        "Built a full-stack serverless file management platform using AWS Lambda, API Gateway, Cognito, S3, and DynamoDB, supporting secure authentication, file upload/download, and metadata tracking.",
+      technologies: ["AWS API Gateway", "S3", "Lambda", "DynamoDB", "Cognito"],
+      github: "https://github.com/vrnagapurkar/VarunDrive",
+    }
   ]
 
   return (
@@ -60,12 +50,6 @@ export function Projects() {
                   <a href={project.github} target="_blank" rel="noopener noreferrer" className="gap-2">
                     <Github className="w-4 h-4" />
                     Code
-                  </a>
-                </Button>
-                <Button asChild variant="default" size="sm" className="flex-1">
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="gap-2">
-                    <ExternalLink className="w-4 h-4" />
-                    Demo
                   </a>
                 </Button>
               </CardFooter>

@@ -12,19 +12,19 @@ export function Contact() {
 
         <div className="flex flex-wrap justify-center gap-4">
           <Button asChild size="lg" variant="default">
-            <a href="mailto:your.email@example.com" className="gap-2">
+            <a href="mailto:vrnagapurkar@gmail.com" className="gap-2">
               <Mail className="w-5 h-5" />
-              your.email@example.com
+              vrnagapurkar@gmail.com
             </a>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="gap-2">
+            <a href="https://github.com/vrnagapurkar" target="_blank" rel="noopener noreferrer" className="gap-2">
               <Github className="w-5 h-5" />
               GitHub
             </a>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" className="gap-2">
+            <a href="https://www.linkedin.com/in/varun-nagapurkar/" target="_blank" rel="noopener noreferrer" className="gap-2">
               <Linkedin className="w-5 h-5" />
               LinkedIn
             </a>
@@ -33,7 +33,7 @@ export function Contact() {
 
         <footer className="mt-20 pt-8 border-t border-border">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Your Name. Built with Next.js and Tailwind CSS.
+            © {new Date().getFullYear()} Varun Nagapurkar. Built with Next.js and Tailwind CSS.
           </p>
         </footer>
       </div>
